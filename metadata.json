@@ -1,0 +1,5 @@
+{
+  "name": "BaseKeepers - Aave Monitor",
+  "description": "A real-time dashboard monitoring Aave V3 liquidations on the Base network, powered by Gemini 2.5 for risk analysis.",
+  "requestFramePermissions": []
+}
